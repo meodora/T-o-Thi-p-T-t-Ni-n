@@ -1,0 +1,7 @@
+{
+  "name": "E-Invitation Creator 2025",
+  "description": "A high-end web application for creating and customizing Year-End Party (Tất Niên) invitations for 2025 using AI-generated content and imagery.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
